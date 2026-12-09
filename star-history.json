@@ -1112,6 +1112,14 @@
         "ForkNeo": 1,
         "api-image-neo": 0
       }
+    },
+    {
+      "date": "2026-12-09",
+      "repos": {
+        "planarian": 1,
+        "ForkNeo": 1,
+        "api-image-neo": 0
+      }
     }
   ]
 }
